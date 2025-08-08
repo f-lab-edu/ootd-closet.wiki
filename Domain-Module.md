@@ -4,11 +4,15 @@
 성공적으로 도메인 모듈을 분리하고 고민이 들었다. 데이터베이스 테이블과 매핑하는 엔티티와 저장을 위한 `JPA Repository`를 같인 모듈에 두어야 하는가?
 
 <img width="551" height="405" alt="closet-module-architecture drawio" src="https://github.com/user-attachments/assets/b0dbb37e-f617-4d11-abc6-96f35843188c" />
-
+   
+<br/>
+  
 ## 모듈 위치
 <div align="center">
   <img width="646" height="172" alt="moduel-위치 drawio" src="https://github.com/user-attachments/assets/75ec9ca5-f1e8-4880-90f8-a6501611cb42" />
 </div>
+   
+<br />
 
 `DIP`에 따라서 리포지터리 구현 클래스는 인프라스트럭처 영역에 위치시킵니다. 도메인 영역에는 리포지터리의 명세를 위한 인터페이스만 존재하고 구현에 대해서 알지 못하게 숨기는 이론에 충실한 구조다.
 
