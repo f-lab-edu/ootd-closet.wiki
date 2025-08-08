@@ -13,4 +13,6 @@
 
 <img width="741" height="672" alt="도메인모듈에-쿼리메소드-비대" src="https://github.com/user-attachments/assets/21518e94-4029-43fc-89ca-32340e91dc7b" />
 
-어떻게 해결하지..? 제일 먼저 생각나는 방법은 쿼리 메소드를 도메인 모듈에서는 만들지 않는다. CURD를 할 수 있는 JpaRepository 를 상속받기만 한다.
+어떻게 해결하지..? 제일 먼저 생각나는 방법은 쿼리 메소드를 도메인 모듈에서는 만들지 않는다. 
+
+CURD를 할 수 있는 JpaRepository 를 상속받기만 한다.
