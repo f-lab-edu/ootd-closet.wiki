@@ -5,14 +5,11 @@
 
 <img width="551" height="405" alt="closet-module-architecture drawio" src="https://github.com/user-attachments/assets/b0dbb37e-f617-4d11-abc6-96f35843188c" />
 
-## 예상되는 문제점
+## 모듈 위치
+<div align="center">
+  <img width="646" height="172" alt="moduel-위치 drawio" src="https://github.com/user-attachments/assets/75ec9ca5-f1e8-4880-90f8-a6501611cb42" />
+</div>
 
-모든 도메인의 Repository 메소드를 `closet-domain` 모듈이 가져간다.
+`DIP`에 따라서 리포지터리 구현 클래스는 인프라스트럭처 영역에 위치시킵니다. 도메인 영역에는 리포지터리의 명세를 위한 인터페이스만 존재하고 구현에 대해서 알지 못하게 숨기는 이론에 충실한 구조다.
 
-내가 생각하기에는 이 도메인 모듈이 비즈니스 로직에 따라서 필요한 쿼리가 만들어지면서 이후에는 엄청 뚱뚱해진 모듈이 될 것으로 예상된다.
-
-<img width="741" height="672" alt="도메인모듈에-쿼리메소드-비대" src="https://github.com/user-attachments/assets/21518e94-4029-43fc-89ca-32340e91dc7b" />
-
-어떻게 해결하지..? 제일 먼저 생각나는 방법은 쿼리 메소드를 도메인 모듈에서는 만들지 않는다. 
-
-CURD를 할 수 있는 JpaRepository 를 상속받기만 한다.
+도메인 모듈에 JpaRepository를 상속 받아 위치시킨다면 `DIP` 원칙을 어기고 있다고 볼 수 있다. 왜냐하면 `DIP`에 따르면 `@Entity`, `@Table` 같은 것들은 구현 기술에 속하기 때문이다. 즉 **도메인이 인프라에 의존하고 있는 구조이다.**
