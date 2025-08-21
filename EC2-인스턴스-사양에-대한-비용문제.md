@@ -21,6 +21,7 @@
 ### T2.small
 T2.small 은 1vCPU, 2GiB 의 사양을 가지고 있습니다. 기존에 메모리 문제를 해결할 수 있습니다.
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/8867dfb8-114c-4266-be11-7b11ccccc6fc" />
+
 * 한 달 약 21 $ = 한화 20,000원
 * 1년 or 3년 약정은 비용 할인이 큰 폭으로 되는 장점이 있습니다.
 서버의 사양의 변경이 더 이상 이루어지지 않는다면 일정 기간 약정을 통해서 요금 할인을 받는게 좋을 것 같습니다. 하지만, 이후 어떻게 될지 모르기 때문에 필요에 따라 선택하기 위해서 결정 시기를 늦추었습니다.
@@ -29,6 +30,7 @@ T2.small 은 1vCPU, 2GiB 의 사양을 가지고 있습니다. 기존에 메모�
 T2.medium 은 2vCPU, 4.0GiB 의 사양을 가지고 있습니다.
 
 <img width="250" height="auto" alt="image" src="https://github.com/user-attachments/assets/f63c9dad-5959-49f4-a5c9-ccf3dbc3ec65" />
+
 * 한 달 약 42 $ = 한화 50,000원
 비용이 많이 늘어납니다. 선택 풀에서 제외했습니다.
 
@@ -36,6 +38,10 @@ T2.medium 은 2vCPU, 4.0GiB 의 사양을 가지고 있습니다.
 T2.small 은 2vCPU, 2.0GiB 의 사양을 가지고 있습니다. 
 
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/dc4f7280-6ed2-4ecf-84e5-97f020a692a7" />
+
 * 한 달 약 19 $ = 한화 20,000 이하
 T2 버전의 small 보다 CPU 스펙이 더 좋으면서 비용 더 저렴합니다.
 
+T2 버전과 T3 버전의 인스턴스의 차이점이 무엇인지 왜 비용은 더 저렴한지, Spring 서버를 띄우기에 어느 버전이 장점을 가지고 있는지 비교하여 선택하는게 좋을 것 같습니다.
+
+## T2, T3 버전
