@@ -11,3 +11,4 @@
 | :--- | :--- | :--- | :--- |
 |system|system@otboo.io|otboo1!|`ADMIN`|
 |리바이|levi@otboo.io|ootboo1!|`USER`|
+|LoadTestUser{i}|test_user${i}@otboo.io|Test1234!|`USER`|
