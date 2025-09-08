@@ -21,6 +21,9 @@
 - 단순 서버 리소스 부족이 아니라, 배치 작업으로 인한 **메모리 부족 → EBS I/O 증가 → CPU가 Disk I/O 작업으로 인한 부하 증가**로 인한 문제임을 지표 분석으로 확인했습니다
 
 > CloudWatch에서 CPU, 메모리, EBS I/O 메트릭을 교차 분석했을 때, CPU 스파이크 시점에 디스크 I/O가 19GB까지 급증한 것을 확인했습니다.
+<div align="center">
+  <img width="700" height="auto" alt="EBS I/O 메트릭" src="https://github.com/user-attachments/assets/f214dcb7-8d51-4b7b-84fb-553b44f126ae" />
+</div>
 
 <br/>
 
