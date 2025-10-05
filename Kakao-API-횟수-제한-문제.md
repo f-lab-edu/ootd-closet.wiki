@@ -18,6 +18,7 @@
 > 하루 요청 횟수가 **100회로 제한**되어 있는 것을 확인했습니다.  
 > **100회 이후 요청부터는** 모두 `429 Too Many Requests` 응답이 반환됩니다.
 
+<br> 
 
 ### 🔍 테스트 개요
 - `ExecutorService`를 사용하여 **100개의 동시 요청** 전송  
@@ -37,4 +38,6 @@
 <div align="center">
 <img width="1300" height="auto" alt="Error Message" src="https://github.com/user-attachments/assets/dafb9ad1-6af7-45ac-b804-7c9067582b3f" />
 </div>
+
+---
 
