@@ -40,7 +40,6 @@
 <img width="1300" height="auto" alt="Error Message" src="https://github.com/user-attachments/assets/dafb9ad1-6af7-45ac-b804-7c9067582b3f" />
 </div>
 
----
 
 ## 해결 방안
 > [!NOTE]
