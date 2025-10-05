@@ -1,9 +1,10 @@
 # KAKAO Map API Rate Limit
 
+<div>
+  <a href="https://developers.kakao.com/docs/latest/ko/getting-started/quota#free" target="_blank">
+    Kakao 쿼터 제한
+  </a>
 
-<br>
-
-<div align="center">
   <img
     width="900"
     height="auto"
