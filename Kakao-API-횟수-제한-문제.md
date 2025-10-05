@@ -1,5 +1,6 @@
 # KAKAO Map API Rate Limit
 
+[#이슈46](https://github.com/f-lab-edu/ootd-closet/issues/46)
 <div>
   <a href="https://developers.kakao.com/docs/latest/ko/getting-started/quota#free" target="_blank">
     Kakao 쿼터 제한
