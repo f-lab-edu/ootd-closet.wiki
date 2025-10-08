@@ -83,7 +83,14 @@
 <br>
 
 ### 구조 개요
-- Kakao API 호출 이전에 `위도/경도` -> `Grid(x, y)` 변환
-- Gird 단위로 Redis 캐싱 적용
-- 캐시 히트 시 API 호출 생략, Miss 시 Kakao API 호출 후 캐싱
+- Kakao API 호출 전에 위도/경도를 `Grid(x, y)` 형태로 변환합니다.
+- 변환된 `x, y` 좌표를 Redis 캐시 키로 사용합니다.
+- 동일 지역의 요청은 캐시된 데이터를 재사용하며, 캐시가 없을 경우에만 Kakao API를 호출합니다.
+
+<div align="center">
+  <img width="900" height="auto" alt="location-cache-sequence" src="https://github.com/user-attachments/assets/dab50adc-bad6-468f-b682-d1f71daa5838" />
+</div>
+
+<br>
+
 
