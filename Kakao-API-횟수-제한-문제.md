@@ -62,3 +62,28 @@
 - Kakao API 장애 또는 Rate Limit 초과 시 서비스 전체가 중단되지 않도록, 서킷 브레이커 적용
 - `Fallback` 로직 필요
 
+<br>
+
+## 캐싱 기반 최적화 설계
+### 설계 배경
+행정 위치 정보 API는 위도(latitude)와 경도(longitude)를 이용해 Kakao API를 호출합니다.
+하지만 위도·경도를 그대로 캐싱하면, 미세한 좌표 차이마다 새로운 키가 생성되어
+**메모리 낭비와 낮은 캐시 재사용률** 문제가 발생합니다.
+
+이를 해결하기 위해 좌표를 일정 단위로 묶은 Grid(x, y) 형태로 변환해
+같은 지역은 하나의 캐시로 관리하도록 최적화했습니다.
+
+<br>
+
+<div align="center">
+  <img width="900" height="auto" alt="위치정보API" src="https://github.com/user-attachments/assets/e4cc2a23-5acc-4a8d-aa8f-cff807e7a44b" />
+  <p>행정 위치 정보 API 명세</p>
+</div>
+
+<br>
+
+### 구조 개요
+- Kakao API 호출 이전에 `위도/경도` -> `Grid(x, y)` 변환
+- Gird 단위로 Redis 캐싱 적용
+- 캐시 히트 시 API 호출 생략, Miss 시 Kakao API 호출 후 캐싱
+
