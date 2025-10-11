@@ -1,4 +1,3 @@
-# KAKAO Map API 개선
 [#이슈46](https://github.com/f-lab-edu/ootd-closet/issues/46)
 <div>
   <a href="https://developers.kakao.com/docs/latest/ko/getting-started/quota#free" target="_blank">
